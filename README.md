@@ -132,6 +132,6 @@ Desenvolvido por **Mário Carvalho**:
 - **Mário de Araújo Carvalho** - *Contribuidor e Develvedor* - [GitHub](https://github.com/MarioCarvalhoBr)
 
 
-LinkedIn: [[Sua URL do LinkedIn](https://www.linkedin.com/in/mariodearaujocarvalho/)](https://www.linkedin.com/in/mariodearaujocarvalho/)
+LinkedIn: [https://www.linkedin.com/in/mariodearaujocarvalho/](https://www.linkedin.com/in/mariodearaujocarvalho/)
 
 GitHub: [@MarioCarvalhoBr](https://github.com/MarioCarvalhoBr/)
