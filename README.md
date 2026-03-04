@@ -126,7 +126,7 @@ Sinta-se livre para usá-lo, modificá-lo e distribuí-lo.
 ## 📞 Contato
 
 Desenvolvido por **Mário Carvalho**: 
-- **Mário de Araújo Carvalho** - *Contribuidor e Develvedor* - [GitHub](https://github.com/MarioCarvalhoBr)
+- **Mário de Araújo Carvalho** - *Contribuidor e Desenvolvedor* - [GitHub](https://github.com/MarioCarvalhoBr)
 
 
 LinkedIn: [https://www.linkedin.com/in/mariodearaujocarvalho/](https://www.linkedin.com/in/mariodearaujocarvalho/)
