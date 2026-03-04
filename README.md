@@ -27,9 +27,6 @@ Um sistema de gestão web focado em arquitetura limpa (MVC) e segurança da info
 
 ## 📸 Screenshots
 
-*(Substitua os links abaixo pelas imagens reais do seu sistema da pasta screenshots/)*
-cada imagem se chama screenshot-01.png, screenshot-02.png, etc.
-
 | Tela de Login | Listagem de Clientes |
 | :---: | :---: |
 | ![Tela de Login](screenshots/screenshot-01.png) | ![Listagem de Clientes](screenshots/screenshot-02.png) |
